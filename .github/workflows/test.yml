@@ -30,7 +30,7 @@ jobs:
       run: |
         sudo apt-get update
         sudo apt-get install -y ffmpeg
-        # FFmpeg is required by OpenAI Whisper for audio processing
+        # FFmpeg decodes audio (whisper_cpp.py and the audio tests)
 
     - name: Create virtual environment
       run: |

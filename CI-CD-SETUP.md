@@ -36,9 +36,9 @@ This document provides a comprehensive overview of the CI/CD setup implemented f
 
 #### `requirements.txt` - Core Dependencies
 ```
-python-telegram-bot>=20.0
-openai-whisper>=20231117
+telethon>=1.40.0
 ```
+Transcription runs whisper.cpp (`whisper-cli`, built statically into the Docker image) through `whisper_cpp.py`, which mirrors the small part of the openai-whisper API the bot uses.
 
 #### `requirements-dev.txt` - Development Dependencies  
 ```

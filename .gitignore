@@ -28,3 +28,7 @@ Vagrantfile
 .env
 .envrc
 .direnv/*
+
+# whisper.cpp models (docker-compose volume) and Telethon sessions
+models/
+*.session

@@ -9,7 +9,7 @@ from collections import defaultdict
 import threading
 
 try:
-    import whisper
+    import whisper_cpp as whisper
 except ImportError:
     whisper = None
 
