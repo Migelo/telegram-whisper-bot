@@ -1,6 +1,9 @@
 services:
   telegram-whisper:
     image: migel0/telegram-whisper
-    restart: unless-stopped  
+    build: .
+    restart: unless-stopped
     env_file:
       - .env
+    volumes:
+      - ./models:/app/models   # ggml models, downloaded on first use

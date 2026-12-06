@@ -1,0 +1,10 @@
+.git
+.github
+.env
+.envrc
+.direnv
+*.session
+models/
+tests/
+__pycache__
+*.pyc
