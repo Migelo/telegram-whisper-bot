@@ -37,7 +37,7 @@ RUN git clone --depth 1 --branch ${WHISPER_CPP_VERSION} https://github.com/ggml-
 
 # ---- python deps into a venv (uv: fast, no pip or cache left behind; bytecode precompiled = less RAM, faster start)
 FROM ${BASE} AS venv
-COPY --from=ghcr.io/astral-sh/uv:0.13.13 /uv /usr/local/bin/uv
+COPY --from=ghcr.io/astral-sh/uv:0.13.14 /uv /usr/local/bin/uv
 COPY requirements.txt /tmp/
 RUN uv venv --python /usr/local/bin/python3 /opt/venv \
  && VIRTUAL_ENV=/opt/venv uv pip install --no-cache -r /tmp/requirements.txt \
