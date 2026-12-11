@@ -1,6 +1,6 @@
 # syntax=docker/dockerfile:1
 # Same pinned base for every bot => base layers are stored and pulled once.
-ARG BASE=python:3.15-slim-trixie@sha256:08a4c22c92b79ec821a7ad49768480039ee5b7accac3955228e75366e30abc8e
+ARG BASE=python:3.15-slim-trixie@sha256:b70a7fb3e60ceaf202ec9643be7d05cfddd334840ec58c54cda64242d743e41d
 
 # ---- build toolchain (never shipped) ----------------------------------------
 FROM ${BASE} AS toolchain
